@@ -36,5 +36,5 @@ Repite el proceso para todos los participantes
 Cuando todos estén en la lista, haz clic en "Sortear Amigo" y **¡Descubre los resultados!**
 
 Para un nuevo sorteo, presiona "Nuevo Sorteo" y la lista se reiniciará.
-
+___
 Autor: Bianka Pantoja
